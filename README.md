@@ -15,4 +15,4 @@
 
 ### 工具
 
-Python（pandas、NumPy、statsmodels、scikit-learn、XGBoost）、事件研究、bootstrap、排列檢定、SQL
+Python（pandas、NumPy、statsmodels、scikit-learn、XGBoost）、事件研究、bootstrap、排列檢定
